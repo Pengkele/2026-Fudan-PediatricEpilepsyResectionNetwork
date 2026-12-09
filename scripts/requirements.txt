@@ -1,0 +1,10 @@
+numpy
+scipy
+nibabel
+antspyx
+networkx
+pandas
+openpyxl
+statsmodels
+matplotlib
+seaborn>=0.13.2

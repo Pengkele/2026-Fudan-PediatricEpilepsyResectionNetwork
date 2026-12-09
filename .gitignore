@@ -1,0 +1,25 @@
+# Brainstorm 数据库和原始数据始终保留在本地。
+/brainstorm_db/
+/data/
+
+# 影像、MATLAB 数据、PDF 和本地被试协变量清单。
+*.[nN][iI][iI]
+*.[nN][iI][iI].[gG][zZ]
+*.[mM][aA][tT]
+*.[pP][dD][fF]
+/sub_lists.xlsx
+
+# derivatives 只纳入轻量 PNG 图和 CSV 表。
+/derivatives/**
+!/derivatives/**/
+!/derivatives/**/*.png
+!/derivatives/**/*.csv
+
+# 运行缓存、日志及编辑器临时文件。
+__pycache__/
+*.py[cod]
+*.log
+*.asv
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,205 @@
+﻿sub_id,resected,age,sex,raw_mean,adjusted_mean,n_rois,comparison_group,group,analysis,metric,adjustment,modality
+sub-0001,0,7.0,Male,93.0,93.0,4,0,Contralateral,homologous,degree,none,mri
+sub-0001,1,7.0,Male,93.0,93.0,4,1,Resected side,homologous,degree,none,mri
+sub-0002,0,15.0,Female,93.0,93.0,20,0,Contralateral,homologous,degree,none,mri
+sub-0002,1,15.0,Female,93.0,93.0,20,1,Resected side,homologous,degree,none,mri
+sub-0004,0,10.0,Male,93.0,93.0,19,0,Contralateral,homologous,degree,none,mri
+sub-0004,1,10.0,Male,93.0,93.0,19,1,Resected side,homologous,degree,none,mri
+sub-0005,0,8.0,Male,93.0,93.0,5,0,Contralateral,homologous,degree,none,mri
+sub-0005,1,8.0,Male,93.0,93.0,5,1,Resected side,homologous,degree,none,mri
+sub-0006,0,11.0,Male,93.0,93.0,4,0,Contralateral,homologous,degree,none,mri
+sub-0006,1,11.0,Male,93.0,93.0,4,1,Resected side,homologous,degree,none,mri
+sub-0008,0,13.0,Female,93.0,93.0,11,0,Contralateral,homologous,degree,none,mri
+sub-0008,1,13.0,Female,93.0,93.0,11,1,Resected side,homologous,degree,none,mri
+sub-0010,0,9.0,Male,93.0,93.0,3,0,Contralateral,homologous,degree,none,mri
+sub-0010,1,9.0,Male,93.0,93.0,3,1,Resected side,homologous,degree,none,mri
+sub-0012,0,17.0,Male,93.0,93.0,4,0,Contralateral,homologous,degree,none,mri
+sub-0012,1,17.0,Male,93.0,93.0,4,1,Resected side,homologous,degree,none,mri
+sub-0013,0,8.0,Male,93.0,93.0,2,0,Contralateral,homologous,degree,none,mri
+sub-0013,1,8.0,Male,93.0,93.0,2,1,Resected side,homologous,degree,none,mri
+sub-0014,0,7.0,Male,93.0,93.0,5,0,Contralateral,homologous,degree,none,mri
+sub-0014,1,7.0,Male,93.0,93.0,5,1,Resected side,homologous,degree,none,mri
+sub-0015,0,8.0,Male,93.0,93.0,15,0,Contralateral,homologous,degree,none,mri
+sub-0015,1,8.0,Male,93.0,93.0,15,1,Resected side,homologous,degree,none,mri
+sub-0016,0,8.0,Male,93.0,93.0,11,0,Contralateral,homologous,degree,none,mri
+sub-0016,1,8.0,Male,93.0,93.0,11,1,Resected side,homologous,degree,none,mri
+sub-0017,0,11.0,Male,93.0,93.0,3,0,Contralateral,homologous,degree,none,mri
+sub-0017,1,11.0,Male,93.0,93.0,3,1,Resected side,homologous,degree,none,mri
+sub-0018,0,10.0,Male,93.0,93.0,5,0,Contralateral,homologous,degree,none,mri
+sub-0018,1,10.0,Male,93.0,93.0,5,1,Resected side,homologous,degree,none,mri
+sub-0019,0,11.0,Male,93.0,93.0,6,0,Contralateral,homologous,degree,none,mri
+sub-0019,1,11.0,Male,93.0,93.0,6,1,Resected side,homologous,degree,none,mri
+sub-0020,0,4.0,Female,93.0,93.0,21,0,Contralateral,homologous,degree,none,mri
+sub-0020,1,4.0,Female,93.0,93.0,21,1,Resected side,homologous,degree,none,mri
+sub-0021,0,3.0,Male,93.0,93.0,20,0,Contralateral,homologous,degree,none,mri
+sub-0021,1,3.0,Male,93.0,93.0,20,1,Resected side,homologous,degree,none,mri
+sub-0001,0,7.0,Male,56.90897563473693,45.444186272054,4,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,1,7.0,Male,57.05109184473659,45.43209128367227,4,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,0,15.0,Female,43.69752296988447,46.5090295702346,20,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,1,15.0,Female,42.97705086159639,45.63434626356513,20,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,0,10.0,Male,39.08060836586177,38.03836950723939,19,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,1,10.0,Male,41.12214481886883,39.92569476186506,19,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,0,8.0,Male,60.811847391906916,52.06856929887668,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,1,8.0,Male,62.22254121485302,53.32505192344138,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,0,11.0,Male,53.806916245530594,46.271224837263816,4,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,1,11.0,Male,55.9362324631947,48.246329856546524,4,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,0,13.0,Female,34.98455607751449,43.630699591787874,11,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,1,13.0,Female,38.75160788456498,47.55196259721976,11,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,0,9.0,Male,54.9656667364907,48.43512063569606,3,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,1,9.0,Male,58.188751476273914,51.81241657386067,3,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,0,17.0,Male,53.84159191123803,53.427197678120336,4,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,1,17.0,Male,53.626555465138374,53.36637243040209,4,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,0,8.0,Male,52.90715724055872,47.2462430373086,2,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,1,8.0,Male,53.29861862107295,47.791915616204236,2,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,0,7.0,Male,39.208253799892375,37.78663847167495,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,1,7.0,Male,40.09309587301804,38.825691743182006,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,0,8.0,Male,47.63768951333202,48.69159664571206,15,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,1,8.0,Male,47.854701632967924,49.06281996372936,15,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,0,8.0,Male,48.9939372535232,43.653326001454644,11,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,1,8.0,Male,48.56551573477275,43.37911568108561,11,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,0,11.0,Male,52.27080232656508,46.08021471250223,3,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,1,11.0,Male,55.55884899089486,49.522472575213406,3,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,0,10.0,Male,52.73776476567424,44.19595342244956,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,1,10.0,Male,53.58999372797133,45.20239358312804,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,0,11.0,Male,61.28421305293275,51.94777682478637,6,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,1,11.0,Male,62.5227198839082,53.34049485414323,6,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,0,4.0,Female,47.161504302522616,50.78383695733613,21,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,1,4.0,Female,43.35197187945024,47.12851573264515,21,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,0,3.0,Male,50.03017252550669,50.1146603212117,20,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,1,3.0,Male,53.12619131300211,53.364890307088515,20,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,0,7.0,Male,0.5336463430479474,0.4447229067852513,4,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,1,7.0,Male,0.5327600507867288,0.44406279031574053,4,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,0,15.0,Female,0.4263795563758917,0.45460180362131447,20,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,1,15.0,Female,0.41978996455785156,0.4482383875949821,20,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,0,10.0,Male,0.3758120240772981,0.3618718538461351,19,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,1,10.0,Male,0.39150578290765314,0.377791788468198,19,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,0,8.0,Male,0.593531301502202,0.5276630246721365,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,1,8.0,Male,0.6031602471634911,0.5375181461251335,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,0,11.0,Male,0.518367384596309,0.46178004912346765,4,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,1,11.0,Male,0.5330024449378106,0.4766412852566769,4,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,0,13.0,Female,0.34862758464267735,0.4247667959201315,11,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,1,13.0,Female,0.38530541381364025,0.46121844929938655,11,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,0,9.0,Male,0.5327133802197193,0.48545495613583717,3,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,1,9.0,Male,0.5561564886538206,0.5086718887782307,3,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,0,17.0,Male,0.5309729512891074,0.5300574513831671,4,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,1,17.0,Male,0.5285673251369578,0.5274256494393097,4,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,0,8.0,Male,0.47884691781953703,0.43914610755764494,2,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,1,8.0,Male,0.4811218739993319,0.44119488794573203,2,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,0,7.0,Male,0.37793110321771856,0.36268318055000576,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,1,7.0,Male,0.3837759280624865,0.3683018296030659,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,0,8.0,Male,0.4806832089858213,0.4842162098832539,15,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,1,8.0,Male,0.4822971796764326,0.4856040047821575,15,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,0,8.0,Male,0.467522909252408,0.4229512227806296,11,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,1,8.0,Male,0.4650965630907992,0.42029870082731285,11,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,0,11.0,Male,0.5027618387963005,0.4582158945599984,3,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,1,11.0,Male,0.5252166859942139,0.480444565966204,3,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,0,10.0,Male,0.5159766377921453,0.45239893081297194,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,1,10.0,Male,0.5252944433840213,0.46149056061314014,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,0,11.0,Male,0.5845360456129823,0.5136905342134402,6,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,1,11.0,Male,0.5940869924889188,0.5230153052976689,6,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,0,4.0,Female,0.46796922387523987,0.5075778944733434,21,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,1,4.0,Female,0.4432944900042449,0.48267698481064075,21,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,0,3.0,Male,0.5039622682037405,0.5042129331947443,20,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,1,3.0,Male,0.5274880613873477,0.5275125505866437,20,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,0,7.0,Male,0.0,0.003460515664225336,4,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,1,7.0,Male,0.0005259467040673212,0.005372659751017041,4,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,0,15.0,Female,0.010191678354371202,0.0058133934255164815,20,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,1,15.0,Female,0.007258064516129033,0.004265976969998697,20,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,0,10.0,Male,0.00928864939346965,0.00760037889661999,19,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,1,10.0,Male,0.0051548928422036865,0.0048528197280784105,19,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,0,8.0,Male,0.0,0.0017744704752601002,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,1,8.0,Male,0.0,0.0031606678579844854,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,0,11.0,Male,0.0,0.0030928210086610722,4,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,1,11.0,Male,5.84385226741468e-05,0.0045374569140596045,4,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,0,13.0,Female,0.0046538314420502365,0.0025992030920485056,11,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,1,13.0,Female,0.008181393174380552,0.0047405674416544355,11,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,0,9.0,Male,0.0,0.004786132504344791,3,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,1,9.0,Male,0.0006233442418575658,0.004023279363477972,3,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,0,17.0,Male,0.0,0.0025379147135561704,4,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,1,17.0,Male,0.0005259467040673212,0.0016776640348991068,4,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,0,8.0,Male,0.0,0.0049832826913832244,2,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,1,8.0,Male,0.0,0.003597085308658839,2,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,0,7.0,Male,0.004254324450677887,0.00670219104275703,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,1,7.0,Male,0.0064516129032258064,0.007513282112580564,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,0,8.0,Male,0.004488078541374474,0.003546992801569336,15,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,1,8.0,Male,0.006700950599968833,0.00437366747743931,15,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,0,8.0,Male,0.0013812741722980153,0.0038208217788029213,11,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,1,8.0,Male,0.0034638106166857917,0.004517160840466313,11,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,0,11.0,Male,0.0,0.004593926804969783,3,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,1,11.0,Male,0.0,0.0032077294222453974,3,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,0,10.0,Male,0.00018700327255726976,0.003004627653889844,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,1,10.0,Male,0.0040205703599813,0.00545199735858949,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,0,11.0,Male,0.0002727131058126851,0.003216763520865668,6,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,1,11.0,Male,0.00015583606046439146,0.00171368909279299,6,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,0,4.0,Female,0.006522852245152386,0.007179419661941638,21,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,1,4.0,Female,0.0019702130501569495,0.0012405830842218163,21,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,0,3.0,Male,0.0024544179523141654,0.005324932246259876,20,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,1,3.0,Male,0.0017648433847592335,0.003249160295980559,20,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,0,7.0,Male,0.47719081803464963,0.40454447938624394,4,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,1,7.0,Male,0.4710135177989165,0.3981823398346448,4,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,0,15.0,Female,0.39927842856758,0.41841372879232414,20,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,1,15.0,Female,0.3938655161555147,0.41281597706439277,20,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,0,10.0,Male,0.37230691050853615,0.3603936943675963,19,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,1,10.0,Male,0.38699071826416614,0.3748926628073603,19,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,0,8.0,Male,0.5321547367189545,0.4843491633734872,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,1,8.0,Male,0.5441752363528657,0.4961848236915324,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,0,11.0,Male,0.4540674512608057,0.4152792064513819,4,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,1,11.0,Male,0.47011291204045597,0.43113982791516603,4,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,0,13.0,Female,0.3577085024903375,0.41077300989826565,11,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,1,13.0,Female,0.3784275282870869,0.4316768750108811,11,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,0,9.0,Male,0.4452662058731049,0.42075858374028147,3,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,1,9.0,Male,0.4760027371759035,0.4516799543589461,3,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,0,17.0,Male,0.46564487608182775,0.48449455248597584,4,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,1,17.0,Male,0.45506645456330264,0.4741009702833168,4,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,0,8.0,Male,0.42543096750840836,0.40744932692807934,2,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,1,8.0,Male,0.4274835089921725,0.40968670772770954,2,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,0,7.0,Male,0.38098704422959184,0.36327016302146103,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,1,7.0,Male,0.39518036443732196,0.3776483225450572,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,0,8.0,Male,0.42814526216290516,0.4278627406860982,15,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,1,8.0,Male,0.4320311767585382,0.4319334945975973,15,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,0,8.0,Male,0.41875342838251356,0.3828554723855538,11,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,1,8.0,Male,0.4137975272049641,0.3780844105238704,11,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,0,11.0,Male,0.44339249434521416,0.4244539199570001,3,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,1,11.0,Male,0.465088931329273,0.446335196256925,3,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,0,10.0,Male,0.45327163975150586,0.41019372369192597,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,1,10.0,Male,0.4642125618385303,0.4213194850948164,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,0,11.0,Male,0.4997836992898985,0.44915198429510594,6,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,1,11.0,Male,0.5097470955027937,0.4593002198238672,6,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,0,4.0,Female,0.4347691546717598,0.44656217985516133,21,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,1,4.0,Female,0.4072771745318355,0.41925503903110306,21,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,0,3.0,Male,0.48269991267412404,0.47370789836499566,20,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,1,3.0,Male,0.5129762917153892,0.5041691167221268,20,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,0,7.0,Male,0.6304542371373627,0.5201239778037317,4,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0001,1,7.0,Male,0.6331672565621538,0.5204185695603561,4,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,0,15.0,Female,0.501175042781266,0.526165289938574,20,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0002,1,15.0,Female,0.49485642035512384,0.5174282398442653,20,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,0,10.0,Male,0.4683978960804522,0.4584631237160537,19,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0004,1,10.0,Male,0.48501734681491315,0.472664146782348,19,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,0,8.0,Male,0.6677136008746549,0.5847731611937151,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0005,1,8.0,Male,0.6834764770681238,0.5981176097190173,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,0,11.0,Male,0.5980411961567116,0.5247755609111577,4,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0006,1,11.0,Male,0.6202729471747617,0.5445888842610411,4,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,0,13.0,Female,0.43730449295583507,0.514335389712246,11,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0008,1,13.0,Female,0.46030314540699985,0.5397524698315774,11,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,0,9.0,Male,0.6055500018201413,0.54362874761142,3,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0010,1,9.0,Male,0.6388538484702981,0.5793510219297434,3,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,0,17.0,Male,0.5948367024035529,0.5911329814103381,4,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0012,1,17.0,Male,0.5913279276711577,0.5900426343461096,4,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,0,8.0,Male,0.5998485713566197,0.546037355489976,2,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0013,1,8.0,Male,0.6041980540674463,0.5528052658689694,2,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,0,7.0,Male,0.4792840212557639,0.4621179064920834,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0014,1,7.0,Male,0.4891213368605786,0.4743736497650647,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,0,8.0,Male,0.5242510684849581,0.534841121041987,15,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0015,1,8.0,Male,0.5288490375782777,0.5418575178034732,15,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,0,8.0,Male,0.5527965945352477,0.5005198951226081,11,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0016,1,8.0,Male,0.5446792387515926,0.4948209670071197,11,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,0,11.0,Male,0.5846053723122511,0.5256023731357106,3,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0017,1,11.0,Male,0.6172762496543166,0.5606916781459428,3,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,0,10.0,Male,0.5771166642626977,0.4957029493557227,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0018,1,10.0,Male,0.5811573677112081,0.5021620804723996,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,0,11.0,Male,0.6709938741534142,0.5814142096596494,6,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0019,1,11.0,Male,0.6822358428447778,0.5950746060191797,6,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,0,4.0,Female,0.5324057687299835,0.5644538673654254,21,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0020,1,4.0,Female,0.49208718710419286,0.5265537134078014,21,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,0,3.0,Male,0.5634385070097401,0.5628691491094342,20,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri
+sub-0021,1,3.0,Male,0.5958460182078865,0.5976950879757473,20,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,mri

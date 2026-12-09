@@ -1,0 +1,193 @@
+﻿sub_id,resected,age,sex,raw_mean,adjusted_mean,n_rois,comparison_group,group,analysis,metric,adjustment,modality,band,frequency_range_hz,atlas
+sub-0001,0,7.0,Male,383.0,383.0,12,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0001,1,7.0,Male,383.0,383.0,12,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0002,0,15.0,Female,383.0,383.0,60,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0002,1,15.0,Female,383.0,383.0,60,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0004,0,10.0,Male,383.0,383.0,48,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0004,1,10.0,Male,383.0,383.0,48,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0005,0,8.0,Male,383.0,383.0,20,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0005,1,8.0,Male,383.0,383.0,20,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0006,0,11.0,Male,383.0,383.0,11,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0006,1,11.0,Male,383.0,383.0,11,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0008,0,13.0,Female,383.0,383.0,22,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0008,1,13.0,Female,383.0,383.0,22,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0010,0,9.0,Male,383.0,383.0,10,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0010,1,9.0,Male,383.0,383.0,10,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0012,0,17.0,Male,383.0,383.0,8,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0012,1,17.0,Male,383.0,383.0,8,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0013,0,8.0,Male,383.0,383.0,8,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0013,1,8.0,Male,383.0,383.0,8,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0014,0,7.0,Male,383.0,383.0,5,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0014,1,7.0,Male,383.0,383.0,5,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0015,0,8.0,Male,383.0,383.0,38,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0015,1,8.0,Male,383.0,383.0,38,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0016,0,8.0,Male,383.0,383.0,26,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0016,1,8.0,Male,383.0,383.0,26,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0017,0,11.0,Male,383.0,383.0,7,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0017,1,11.0,Male,383.0,383.0,7,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0018,0,10.0,Male,383.0,383.0,16,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0018,1,10.0,Male,383.0,383.0,16,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0019,0,11.0,Male,383.0,383.0,13,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0019,1,11.0,Male,383.0,383.0,13,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0020,0,4.0,Female,383.0,383.0,51,0,Contralateral,homologous,degree,none,pet,whole,,aicha
+sub-0020,1,4.0,Female,383.0,383.0,51,1,Resected side,homologous,degree,none,pet,whole,,aicha
+sub-0001,0,7.0,Male,197.48950239937724,158.1422907239427,12,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0001,1,7.0,Male,190.7636792074784,145.0746304048574,12,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,0,15.0,Female,106.72078303494662,148.97015488259643,60,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,1,15.0,Female,99.38988021120525,135.2974149316686,60,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,0,10.0,Male,149.3350442147003,168.60853491174694,48,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,1,10.0,Male,116.50101801706815,129.43267158692836,48,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,0,8.0,Male,211.45768734732656,189.01226653537998,20,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,1,8.0,Male,191.244991486646,162.457733547513,20,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,0,11.0,Male,159.23089417488256,157.38478886764332,11,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,1,11.0,Male,150.49199022931762,142.30404779489191,11,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,0,13.0,Female,98.78532843974016,179.27267022732323,22,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,1,13.0,Female,68.34257645799055,155.1717553727601,22,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,0,9.0,Male,197.51300631122882,174.71667633093688,10,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,1,9.0,Male,192.89815874841196,176.44366589530645,10,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,0,17.0,Male,159.42247999232222,173.91329872159858,8,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,1,17.0,Male,123.33613248109036,144.16878833755317,8,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,0,8.0,Male,221.0221212217676,187.86798838162312,8,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,1,8.0,Male,169.88919388529996,143.07689817234194,8,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,0,7.0,Male,190.05632504684087,140.99109476640876,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,1,7.0,Male,190.7899390795428,148.06654592629715,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,0,8.0,Male,140.98250887059814,161.69243183311073,38,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,1,8.0,Male,109.7021801081445,136.75394019784358,38,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,0,8.0,Male,151.7321806621649,162.38822209066151,26,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,1,8.0,Male,82.75790472160891,99.75578327729198,26,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,0,11.0,Male,174.74570001573676,158.75223786148695,7,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,1,11.0,Male,170.07372674322139,160.422101716158,7,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,0,10.0,Male,128.56052022857216,105.42714740674617,16,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,1,10.0,Male,104.75800535030928,87.96646965566975,16,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,0,11.0,Male,174.15953276722763,150.71777139038463,13,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,1,11.0,Male,187.56951112540068,170.46958687574414,13,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,0,4.0,Female,174.62221708836609,160.45447697108807,51,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,1,4.0,Female,104.02355759427874,96.19765460418716,51,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0001,0,7.0,Male,0.45355063842159343,0.36805348083550227,12,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0001,1,7.0,Male,0.44185543889439044,0.3450525648528659,12,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,0,15.0,Female,0.2428668576679849,0.33720304579369553,60,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,1,15.0,Female,0.22363784105623105,0.3066683127265083,60,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,0,10.0,Male,0.3521000753077342,0.388497624935836,48,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,1,10.0,Male,0.28185506234554353,0.306946895518212,48,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,0,8.0,Male,0.4895101282738529,0.4424542348439197,20,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,1,8.0,Male,0.4521214133919744,0.3937598035066079,20,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,0,11.0,Male,0.3723413569265119,0.37092122524492194,11,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,1,11.0,Male,0.35893480510738934,0.3462089569703661,11,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,0,13.0,Female,0.2475421946233454,0.42395068752591797,22,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,1,13.0,Female,0.17785687281621254,0.36557108217421846,22,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,0,9.0,Male,0.4440908986638698,0.4025280444270293,10,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,1,9.0,Male,0.43729413410532125,0.4070369963239141,10,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,0,17.0,Male,0.3525657748735782,0.3924441150631408,8,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,1,17.0,Male,0.2931049008997877,0.34428895754478367,8,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,0,8.0,Male,0.49909486158156197,0.4332957740057328,8,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,1,8.0,Male,0.406002576995647,0.35150920587525125,8,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,0,7.0,Male,0.4279551106930725,0.3290015202761021,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,1,7.0,Male,0.43072551200846554,0.3430776380469285,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,0,8.0,Male,0.33583840653251207,0.37532823613992894,38,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,1,8.0,Male,0.2681006399178155,0.31889618598066566,38,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,0,8.0,Male,0.3513797725045175,0.3715228366170397,26,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,1,8.0,Male,0.20078627880195457,0.23223505936991018,26,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,0,11.0,Male,0.38393110591856905,0.3582816848954465,7,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,1,11.0,Male,0.38061074963144703,0.3662670450637578,7,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,0,10.0,Male,0.2526504607387331,0.20887425697216241,16,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,1,10.0,Male,0.21824150051827068,0.1857710132071333,16,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,0,11.0,Male,0.39924527138530286,0.3536728787808419,13,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,1,11.0,Male,0.42740861049129575,0.3931419343422681,13,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,0,4.0,Female,0.3885288613588028,0.35929518336706423,51,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,1,4.0,Female,0.2519069183903008,0.23397895685399553,51,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0001,0,7.0,Male,0.0008019721223554285,0.0008019721223554285,12,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0001,1,7.0,Male,0.0006504631844672581,0.0006504631844672581,12,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0002,0,15.0,Female,0.002472443599943497,0.002472443599943497,60,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0002,1,15.0,Female,0.0030500002278329896,0.0030500002278329896,60,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0004,0,10.0,Male,0.0019881276229272893,0.0019881276229272893,48,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0004,1,10.0,Male,0.0020644516743446384,0.0020644516743446384,48,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0005,0,8.0,Male,0.0011927056990143944,0.0011927056990143944,20,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0005,1,8.0,Male,0.0009801375199923446,0.0009801375199923446,20,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0006,0,11.0,Male,0.0016130575642830777,0.0016130575642830777,11,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0006,1,11.0,Male,0.0038860023139546877,0.0038860023139546877,11,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0008,0,13.0,Female,0.00404258571387739,0.00404258571387739,22,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0008,1,13.0,Female,0.002872559753343863,0.002872559753343863,22,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0010,0,9.0,Male,0.000608314081445737,0.000608314081445737,10,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0010,1,9.0,Male,0.003831695214140227,0.003831695214140227,10,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0012,0,17.0,Male,0.0012149194154716825,0.0012149194154716825,8,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0012,1,17.0,Male,0.0026895684387516572,0.0026895684387516572,8,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0013,0,8.0,Male,0.0009483548179842248,0.0009483548179842248,8,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0013,1,8.0,Male,0.0018864571514497011,0.0018864571514497011,8,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0014,0,7.0,Male,0.0029882574877311933,0.0029882574877311933,5,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0014,1,7.0,Male,0.006665481935122277,0.006665481935122277,5,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0015,0,8.0,Male,0.0015123314005901112,0.0015123314005901112,38,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0015,1,8.0,Male,0.0030714285200376715,0.0030714285200376715,38,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0016,0,8.0,Male,0.001955332816678216,0.001955332816678216,26,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0016,1,8.0,Male,0.00258888378309318,0.00258888378309318,26,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0017,0,11.0,Male,0.00026754102458448147,0.00026754102458448147,7,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0017,1,11.0,Male,0.002929281291070965,0.002929281291070965,7,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0018,0,10.0,Male,0.003315824368105204,0.003315824368105204,16,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0018,1,10.0,Male,0.0034046792339343566,0.0034046792339343566,16,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0019,0,11.0,Male,0.0021083314318041534,0.0021083314318041534,13,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0019,1,11.0,Male,0.0012460711953555719,0.0012460711953555719,13,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0020,0,4.0,Female,0.0028832934893640856,0.0028832934893640856,51,0,Contralateral,homologous,betweenness,none,pet,whole,,aicha
+sub-0020,1,4.0,Female,0.0033448563218159734,0.0033448563218159734,51,1,Resected side,homologous,betweenness,none,pet,whole,,aicha
+sub-0001,0,7.0,Male,0.44369249652474885,0.3831651692595057,12,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0001,1,7.0,Male,0.4333360027402661,0.3674311323721735,12,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,0,15.0,Female,0.2866783055120392,0.35913613061847643,60,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,1,15.0,Female,0.2709414526477007,0.33802173465128854,60,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,0,10.0,Male,0.36571935837126485,0.38817034865873357,48,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,1,10.0,Male,0.311417076785271,0.32849052396989026,48,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,0,8.0,Male,0.47371199276412257,0.43584269716187246,20,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,1,8.0,Male,0.446305074362336,0.4030582356572364,20,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,0,11.0,Male,0.385265353395786,0.37685795398910443,11,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,1,11.0,Male,0.36917772089943274,0.3553927783899017,11,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,0,13.0,Female,0.2799098880704682,0.4143734631839973,22,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,1,13.0,Female,0.23113551931867218,0.3709766375350508,22,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,0,9.0,Male,0.42224274722429306,0.4005784484918397,10,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,1,9.0,Male,0.427281871959989,0.4109951163303852,10,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,0,17.0,Male,0.37782293184099525,0.4025654512073395,8,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,1,17.0,Male,0.33025409470543166,0.36037415717462534,8,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,0,8.0,Male,0.48240038696545634,0.4353188080390594,8,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,1,8.0,Male,0.4065685161410881,0.3648644803175406,8,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,0,7.0,Male,0.42117254222676487,0.35236765562171907,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,1,7.0,Male,0.4263510701279537,0.36292372662575734,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,0,8.0,Male,0.34448976804967235,0.37313635786029986,38,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,1,8.0,Male,0.29643580608172515,0.3304599389952021,38,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,0,8.0,Male,0.358675649166242,0.3744286983418475,26,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,1,8.0,Male,0.2573143617169331,0.2784449539953881,26,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,0,11.0,Male,0.38353188516071507,0.3720746133109503,7,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,1,11.0,Male,0.3871476307705701,0.3810679020236547,7,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,0,10.0,Male,0.30637215098691384,0.27961322415631656,16,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,1,10.0,Male,0.2842664903402888,0.26288510661254094,16,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,0,11.0,Male,0.3880031146759247,0.36007364246277734,13,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,1,11.0,Male,0.4148583205674028,0.39230639145710494,13,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,0,4.0,Female,0.38493904946441304,0.37541778154750466,51,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,1,4.0,Female,0.2836703934992673,0.2795266686852084,51,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0001,0,7.0,Male,0.542336081663933,0.4600773935661562,12,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0001,1,7.0,Male,0.5282982823368185,0.43205000017951534,12,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,0,15.0,Female,0.34748606287305406,0.4414900150576838,60,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0002,1,15.0,Female,0.3325707737206101,0.4125851318457134,60,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,0,10.0,Male,0.43743898809500426,0.4792973934716045,48,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0004,1,10.0,Male,0.3697115038746582,0.39758031519173204,48,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,0,8.0,Male,0.5734180447955947,0.5231513323417494,20,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0005,1,8.0,Male,0.5297425339036594,0.4654862273902878,20,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,0,11.0,Male,0.4606204873685778,0.45040398541979293,11,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0006,1,11.0,Male,0.436316620765364,0.4121105247570526,11,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,0,13.0,Female,0.3261233133464681,0.49838188535042743,22,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0008,1,13.0,Female,0.2654695049168429,0.45171767098032856,22,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,0,9.0,Male,0.5425994142183381,0.49359630428895346,10,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0010,1,9.0,Male,0.5311376570995847,0.4961241412297265,10,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,0,17.0,Male,0.46611061377309115,0.493599306700885,8,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0012,1,17.0,Male,0.38197953332562495,0.4234578203129452,8,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,0,8.0,Male,0.5969002622190633,0.5239575415622573,8,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0013,1,8.0,Male,0.4803357244288039,0.42138259783152426,8,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,0,7.0,Male,0.5266647235113766,0.4209117320510104,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0014,1,7.0,Male,0.5248245503553143,0.4330611529544746,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,0,8.0,Male,0.4208445831374012,0.4648123314952353,38,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0015,1,8.0,Male,0.35469538408454065,0.41265272650190127,38,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,0,8.0,Male,0.44275417607214806,0.4661298708718457,26,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0016,1,8.0,Male,0.303201577528303,0.3405668663875272,26,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,0,11.0,Male,0.49619221011783293,0.4622184568721888,7,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0017,1,11.0,Male,0.4798534967153821,0.4598693375292644,7,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,0,10.0,Male,0.39763867801517777,0.3474569773362985,16,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0018,1,10.0,Male,0.34730452891717317,0.3111124222978204,16,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,0,11.0,Male,0.4903525115872184,0.44081639762966635,13,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0019,1,11.0,Male,0.5161724978874113,0.48062597798938583,13,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,0,4.0,Female,0.4893413488151185,0.4629404731956838,51,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha
+sub-0020,1,4.0,Female,0.3367255194625138,0.3243142379026056,51,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,aicha

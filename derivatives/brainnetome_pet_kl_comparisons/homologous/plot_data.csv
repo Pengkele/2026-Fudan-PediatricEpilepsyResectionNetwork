@@ -1,0 +1,193 @@
+﻿sub_id,resected,age,sex,raw_mean,adjusted_mean,n_rois,comparison_group,group,analysis,metric,adjustment,modality,band,frequency_range_hz,atlas
+sub-0001,0,7.0,Male,245.0,245.0,6,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0001,1,7.0,Male,245.0,245.0,6,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0002,0,15.0,Female,245.0,245.0,53,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0002,1,15.0,Female,245.0,245.0,53,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0004,0,10.0,Male,245.0,245.0,45,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0004,1,10.0,Male,245.0,245.0,45,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0005,0,8.0,Male,245.0,245.0,9,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0005,1,8.0,Male,245.0,245.0,9,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0006,0,11.0,Male,245.0,245.0,5,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0006,1,11.0,Male,245.0,245.0,5,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0008,0,13.0,Female,245.0,245.0,22,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0008,1,13.0,Female,245.0,245.0,22,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0010,0,9.0,Male,245.0,245.0,6,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0010,1,9.0,Male,245.0,245.0,6,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0012,0,17.0,Male,245.0,245.0,5,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0012,1,17.0,Male,245.0,245.0,5,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0013,0,8.0,Male,245.0,245.0,4,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0013,1,8.0,Male,245.0,245.0,4,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0014,0,7.0,Male,245.0,245.0,11,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0014,1,7.0,Male,245.0,245.0,11,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0015,0,8.0,Male,245.0,245.0,31,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0015,1,8.0,Male,245.0,245.0,31,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0016,0,8.0,Male,245.0,245.0,18,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0016,1,8.0,Male,245.0,245.0,18,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0017,0,11.0,Male,245.0,245.0,2,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0017,1,11.0,Male,245.0,245.0,2,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0018,0,10.0,Male,245.0,245.0,12,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0018,1,10.0,Male,245.0,245.0,12,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0019,0,11.0,Male,245.0,245.0,8,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0019,1,11.0,Male,245.0,245.0,8,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0020,0,4.0,Female,245.0,245.0,35,0,Contralateral,homologous,degree,none,pet,whole,,brainnetome
+sub-0020,1,4.0,Female,245.0,245.0,35,1,Resected side,homologous,degree,none,pet,whole,,brainnetome
+sub-0001,0,7.0,Male,136.9407451316336,103.8789199308116,6,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,1,7.0,Male,130.02834317306875,94.39498609626075,6,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,0,15.0,Female,66.4735851866947,98.64652946871938,53,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,1,15.0,Female,57.693182861788266,87.29459526782695,53,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,0,10.0,Male,98.28944641565548,112.5136599355929,45,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,1,10.0,Male,82.37296539656798,94.02564704051942,45,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,0,8.0,Male,148.83830194692518,123.40828314723876,9,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,1,8.0,Male,142.00173355767245,114.00018288200005,9,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,0,11.0,Male,113.66445758206513,94.35411944129638,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,1,11.0,Male,109.00031130001385,87.1184412832591,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,0,13.0,Female,67.74535302975984,116.68072308250393,22,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,1,13.0,Female,48.1602865798081,99.66718850853817,22,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,0,9.0,Male,119.52987170943167,105.87499569992644,6,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,1,9.0,Male,130.26853830520173,119.1851941716825,6,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,0,17.0,Male,99.83579930797805,107.64744788494332,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,1,17.0,Male,90.25858509753334,100.64176555048462,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,0,8.0,Male,151.79484766676302,126.75647997771259,4,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,1,8.0,Male,135.01545944664292,112.5486236335785,4,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,0,7.0,Male,112.80045949111349,87.37216030574352,11,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,1,7.0,Male,109.12329833356802,86.26653102418403,11,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,0,8.0,Male,90.00167172375947,104.68746764636585,31,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,1,8.0,Male,68.41836534690862,85.67569314550097,31,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,0,8.0,Male,109.40325478906284,113.01051541847418,18,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,1,8.0,Male,63.08012910675538,69.2589216121527,18,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,0,11.0,Male,123.09026755125296,110.02406985909667,2,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,1,11.0,Male,118.98480579762983,108.49013998145952,2,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,0,10.0,Male,97.28368628804584,80.43404659884297,12,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,1,10.0,Male,85.87302067582418,71.59491286260727,12,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,0,11.0,Male,113.9580634300805,94.7381465374268,8,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,1,11.0,Male,125.53505202766829,108.88666701100058,8,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,0,4.0,Female,122.2917974015142,103.91361283270717,35,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,1,4.0,Female,82.25232613694766,66.44567344412664,35,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,0,7.0,Male,0.4898245956930974,0.3785212377657872,6,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,1,7.0,Male,0.47078931402517643,0.3520218211130393,6,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,0,15.0,Female,0.23076312503082927,0.3494020324555383,53,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,1,15.0,Female,0.20077663561203232,0.31195140805191446,53,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,0,10.0,Male,0.3623962135890834,0.4088696431438532,45,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,1,10.0,Male,0.3095531765559197,0.3485624711258626,45,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,0,8.0,Male,0.5518121829715269,0.46386189898336977,9,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,1,8.0,Male,0.5339332903553583,0.43851887138237433,9,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,0,11.0,Male,0.41818855560971546,0.35385224367643014,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,1,11.0,Male,0.4047934197055324,0.33299297278742024,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,0,13.0,Female,0.2616232836105953,0.43482034459852004,22,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,1,13.0,Female,0.19198053935256257,0.37264173532531414,22,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,0,9.0,Male,0.4345745681523518,0.39458655788269975,6,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,1,9.0,Male,0.4684837942039068,0.43595991891908153,6,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,0,17.0,Male,0.34939836874614744,0.3888011917051172,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,1,17.0,Male,0.32866029396668817,0.37552725191048475,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,0,8.0,Male,0.5407622130788912,0.4608022572841049,4,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,1,8.0,Male,0.4991390162137071,0.4266431954037476,4,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,0,7.0,Male,0.3981724682421726,0.31061458652553753,11,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,1,7.0,Male,0.39261875028987353,0.31252500355806534,11,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,0,8.0,Male,0.33393576512729,0.3800752687380221,31,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,1,8.0,Male,0.25779853717878043,0.31140217577433943,31,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,0,8.0,Male,0.39193875840156334,0.3987081491979817,18,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,1,8.0,Male,0.23550601713849995,0.2497395429197451,18,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,0,11.0,Male,0.41570096955489166,0.3855799272356316,2,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,1,11.0,Male,0.41725755457086755,0.3946006472364344,2,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,0,10.0,Male,0.31425263004077336,0.26139351531972305,12,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,1,10.0,Male,0.28957137251659343,0.24417639278036987,12,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,0,11.0,Male,0.43184987951606374,0.3721114155954678,8,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,1,11.0,Male,0.4676563685815033,0.41538203964573417,8,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,0,4.0,Female,0.4428024399268043,0.3753264648858643,35,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,1,4.0,Female,0.3197751921002569,0.25976335204414375,35,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,0,7.0,Male,0.001243448198951712,0.0035242279475041403,6,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,1,7.0,Male,0.00037359205977472956,0.004142339688429922,6,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,0,15.0,Female,0.007165897599373805,0.004028535706681464,53,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,1,15.0,Female,0.00413718224685482,0.0024877882342652425,53,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,0,10.0,Male,0.0024408014571949,0.0022946887725546583,45,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,1,10.0,Male,0.0024147801196981525,0.003756635315160675,45,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,0,8.0,Male,0.0009330508159547973,-0.00011955382644837257,9,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,1,8.0,Male,0.0033827738745771537,0.0038181371122767475,9,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,0,11.0,Male,0.009200401472064235,0.004342532418534048,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,1,11.0,Male,0.014566744730679157,0.011196843557251734,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,0,13.0,Female,0.004778125855409228,0.004087094149767983,22,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,1,13.0,Female,0.006093555156787007,0.003914555571042999,22,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,0,9.0,Male,0.0011375041820006692,0.002772625235323596,6,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,1,9.0,Male,0.009256161480985839,0.009403314654206,6,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,0,17.0,Male,0.0010036801605888257,0.0011819399609402062,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,1,17.0,Male,0.0057945801271328205,0.004484872047381437,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,0,8.0,Male,0.0013800602208096353,0.0019259190968151014,4,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,1,8.0,Male,0.015322850451656074,0.014380741447558775,4,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,0,7.0,Male,0.0010219288907813498,0.0034983749974740242,11,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,1,7.0,Male,0.0036984093190182183,0.00468688754560813,11,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,0,8.0,Male,0.0032085388359468594,0.004256470241284172,31,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,1,8.0,Male,0.005722056141335434,0.005282019666569985,31,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,0,8.0,Male,0.002397680383628862,0.003477795538885395,18,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,1,8.0,Male,0.0056503475707222785,0.0052424948458760475,18,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,0,11.0,Male,0.0005687520910003346,-0.0010313758173370708,2,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,1,11.0,Male,0.0070090331214453,0.0039209373330051315,2,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,0,10.0,Male,0.0027601204416192707,0.0030040656517083576,12,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,1,10.0,Male,0.008062897290063566,0.00681887462004989,12,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,0,11.0,Male,0.0009953161592505856,0.002689690141095031,8,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,1,11.0,Male,0.003747072599531616,0.003953478701273298,8,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,0,4.0,Female,0.00259714190125699,0.0037385210205189605,35,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,1,4.0,Female,0.0026210390479376763,0.0022744502870968835,35,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,0,7.0,Male,0.46950065075397274,0.3876150276282326,6,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,1,7.0,Male,0.45602811790542447,0.3728862287888837,6,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,0,15.0,Female,0.2793707154797501,0.3675732232725398,53,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,1,15.0,Female,0.25705274896951386,0.343998990771503,53,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,0,10.0,Male,0.3727579900457669,0.4009914358980394,45,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,1,10.0,Male,0.33207753728267336,0.3590547171441453,45,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,0,8.0,Male,0.5448041806964369,0.4705449558841843,9,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,1,8.0,Male,0.5333765295551024,0.45786103875204925,9,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,0,11.0,Male,0.42655851496717306,0.3632076227118202,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,1,11.0,Male,0.40730359997261906,0.3426964417264656,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,0,13.0,Female,0.2916501257535609,0.42321466225395815,22,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,1,13.0,Female,0.2356818849062546,0.3685026873974524,22,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,0,9.0,Male,0.4040453272849345,0.3868597169311041,6,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,1,9.0,Male,0.4548739063940439,0.4389445620310141,6,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,0,17.0,Male,0.3818903438002966,0.4045508241025272,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,1,17.0,Male,0.36361156512144305,0.38752831141447414,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,0,8.0,Male,0.5116928826816992,0.45828209497430067,4,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,1,8.0,Male,0.4822384582453948,0.43008393652879684,4,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,0,7.0,Male,0.39207054393275925,0.3365439035381321,11,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,1,7.0,Male,0.39811502918050673,0.3438446547766802,11,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,0,8.0,Male,0.34396175382037514,0.37622315051049526,31,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,1,8.0,Male,0.28975979551585435,0.323277458196775,31,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,0,8.0,Male,0.386897574314863,0.3930180211058471,18,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,1,8.0,Male,0.2798997711382178,0.28727648392000243,18,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,0,11.0,Male,0.40148504442778843,0.3859611501975636,2,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,1,11.0,Male,0.4243209001751991,0.4100532719357748,2,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,0,10.0,Male,0.34662962413409737,0.3123760695752233,12,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,1,10.0,Male,0.3342634201760768,0.30126613160800325,12,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,0,11.0,Male,0.41980235725778964,0.3781762529645888,8,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,1,11.0,Male,0.45791078823538023,0.4175409499329799,8,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,0,4.0,Female,0.4236542445771067,0.3889609093112286,35,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,1,4.0,Female,0.3234042261809036,0.2899671569058261,35,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,0,7.0,Male,0.5791059768197742,0.4694396672694137,6,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0001,1,7.0,Male,0.5556501599886756,0.43611085901922797,6,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,0,15.0,Female,0.34412791604169357,0.4513964706851245,53,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0002,1,15.0,Female,0.3158654071240641,0.41326097034840775,53,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,0,10.0,Male,0.44811399998547624,0.49418472848498174,45,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0004,1,10.0,Male,0.3962681584599228,0.43246589554034104,45,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,0,8.0,Male,0.6228621547609866,0.537368111862982,9,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0005,1,8.0,Male,0.5942369850911572,0.4988699507740653,9,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,0,11.0,Male,0.49638750562638834,0.4312795934206129,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0006,1,11.0,Male,0.4761274691209601,0.4011465654960974,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,0,13.0,Female,0.3483829025073209,0.5079598328141613,22,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0008,1,13.0,Female,0.27462498095962257,0.4440749026855503,22,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,0,9.0,Male,0.5168735327781809,0.4726276766553983,6,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0010,1,9.0,Male,0.5550692853753197,0.5206964206716244,6,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,0,17.0,Male,0.46495167988278513,0.4849959653620307,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0012,1,17.0,Male,0.4229826800915932,0.452899956989926,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,0,8.0,Male,0.6367944263553394,0.5511396882803469,4,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0013,1,8.0,Male,0.5694686515262656,0.4936869048703602,4,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,0,7.0,Male,0.49699403827491917,0.411998430733237,11,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0014,1,7.0,Male,0.4811880772945829,0.406065461171988,11,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,0,8.0,Male,0.4236433436987067,0.469802499571625,31,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0015,1,8.0,Male,0.3501631447574645,0.40619529204947,31,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,0,8.0,Male,0.4810594703243678,0.4928215804251781,18,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0016,1,8.0,Male,0.3322256188550215,0.3538607203749191,18,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,0,11.0,Male,0.5383165398896007,0.4910240590938776,2,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0017,1,11.0,Male,0.5100703467697532,0.4726508573931173,2,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,0,10.0,Male,0.4448887253375178,0.38737997978974087,12,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0018,1,10.0,Male,0.4035610077544312,0.3559252536257416,12,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,0,11.0,Male,0.4972498607240996,0.4306850044950981,8,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0019,1,11.0,Male,0.5356171689690288,0.4789253041591145,8,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,0,4.0,Female,0.5227338761507154,0.4675973445488777,35,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome
+sub-0020,1,4.0,Female,0.38283502780504675,0.3375714876222964,35,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet,whole,,brainnetome

@@ -1,0 +1,7 @@
+﻿band,frequency_range_hz
+delta,"2, 4"
+theta,"5, 7"
+alpha,"8, 12"
+beta,"15, 29"
+gamma1,"30, 59"
+gamma2,"60, 80"

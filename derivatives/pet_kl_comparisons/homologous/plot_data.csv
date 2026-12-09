@@ -1,0 +1,193 @@
+﻿sub_id,resected,age,sex,raw_mean,adjusted_mean,n_rois,comparison_group,group,analysis,metric,adjustment,modality
+sub-0001,0,7.0,Male,93.0,93.0,4,0,Contralateral,homologous,degree,none,pet
+sub-0001,1,7.0,Male,93.0,93.0,4,1,Resected side,homologous,degree,none,pet
+sub-0002,0,15.0,Female,93.0,93.0,20,0,Contralateral,homologous,degree,none,pet
+sub-0002,1,15.0,Female,93.0,93.0,20,1,Resected side,homologous,degree,none,pet
+sub-0004,0,10.0,Male,93.0,93.0,19,0,Contralateral,homologous,degree,none,pet
+sub-0004,1,10.0,Male,93.0,93.0,19,1,Resected side,homologous,degree,none,pet
+sub-0005,0,8.0,Male,93.0,93.0,5,0,Contralateral,homologous,degree,none,pet
+sub-0005,1,8.0,Male,93.0,93.0,5,1,Resected side,homologous,degree,none,pet
+sub-0006,0,11.0,Male,93.0,93.0,4,0,Contralateral,homologous,degree,none,pet
+sub-0006,1,11.0,Male,93.0,93.0,4,1,Resected side,homologous,degree,none,pet
+sub-0008,0,13.0,Female,93.0,93.0,11,0,Contralateral,homologous,degree,none,pet
+sub-0008,1,13.0,Female,93.0,93.0,11,1,Resected side,homologous,degree,none,pet
+sub-0010,0,9.0,Male,93.0,93.0,3,0,Contralateral,homologous,degree,none,pet
+sub-0010,1,9.0,Male,93.0,93.0,3,1,Resected side,homologous,degree,none,pet
+sub-0012,0,17.0,Male,93.0,93.0,4,0,Contralateral,homologous,degree,none,pet
+sub-0012,1,17.0,Male,93.0,93.0,4,1,Resected side,homologous,degree,none,pet
+sub-0013,0,8.0,Male,93.0,93.0,2,0,Contralateral,homologous,degree,none,pet
+sub-0013,1,8.0,Male,93.0,93.0,2,1,Resected side,homologous,degree,none,pet
+sub-0014,0,7.0,Male,93.0,93.0,5,0,Contralateral,homologous,degree,none,pet
+sub-0014,1,7.0,Male,93.0,93.0,5,1,Resected side,homologous,degree,none,pet
+sub-0015,0,8.0,Male,93.0,93.0,15,0,Contralateral,homologous,degree,none,pet
+sub-0015,1,8.0,Male,93.0,93.0,15,1,Resected side,homologous,degree,none,pet
+sub-0016,0,8.0,Male,93.0,93.0,11,0,Contralateral,homologous,degree,none,pet
+sub-0016,1,8.0,Male,93.0,93.0,11,1,Resected side,homologous,degree,none,pet
+sub-0017,0,11.0,Male,93.0,93.0,3,0,Contralateral,homologous,degree,none,pet
+sub-0017,1,11.0,Male,93.0,93.0,3,1,Resected side,homologous,degree,none,pet
+sub-0018,0,10.0,Male,93.0,93.0,5,0,Contralateral,homologous,degree,none,pet
+sub-0018,1,10.0,Male,93.0,93.0,5,1,Resected side,homologous,degree,none,pet
+sub-0019,0,11.0,Male,93.0,93.0,6,0,Contralateral,homologous,degree,none,pet
+sub-0019,1,11.0,Male,93.0,93.0,6,1,Resected side,homologous,degree,none,pet
+sub-0020,0,4.0,Female,93.0,93.0,21,0,Contralateral,homologous,degree,none,pet
+sub-0020,1,4.0,Female,93.0,93.0,21,1,Resected side,homologous,degree,none,pet
+sub-0001,0,7.0,Male,57.91040499612736,43.18227312495037,4,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,1,7.0,Male,60.46153902191379,44.903945453586694,4,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,0,15.0,Female,35.59058177901338,43.35992673727385,20,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,1,15.0,Female,32.55313683222344,39.49302009333382,20,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,0,10.0,Male,42.78901292570915,45.68155049552858,19,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,1,10.0,Male,38.05788107030805,40.12095694297737,19,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,0,8.0,Male,64.23902644356517,54.74217898938978,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,1,8.0,Male,62.731098418110925,52.404789266785414,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,0,11.0,Male,49.69040306741135,43.9164818539701,4,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,1,11.0,Male,51.16487202451975,44.5614891139284,4,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,0,13.0,Female,35.79646909999508,50.06358444831947,11,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,1,13.0,Female,29.42689935046451,44.523476395939,11,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,0,9.0,Male,52.07522882848545,43.90047372859383,3,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,1,9.0,Male,57.07552228392612,49.73022888118461,3,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,0,17.0,Male,43.41408363989683,45.57401146829586,4,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,1,17.0,Male,38.771902597945996,41.761292123495124,4,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,0,8.0,Male,59.859477711674394,49.15185412528794,2,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,1,8.0,Male,60.100578980651264,50.22241709141491,2,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,0,7.0,Male,46.18903467772658,43.10036150006503,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,1,7.0,Male,45.27639368396355,43.01718220345209,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,0,8.0,Male,41.33074507244463,44.36777041658916,15,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,1,8.0,Male,37.22565138489376,41.09213842618839,15,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,0,8.0,Male,48.63607633867418,46.118614028147164,11,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,1,8.0,Male,38.0988242090439,36.41082359566698,11,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,0,11.0,Male,47.93384598477161,41.31517040192937,3,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,1,11.0,Male,55.31624705744874,49.52703317175661,3,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,0,10.0,Male,42.05790736314396,34.15696343037272,5,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,1,10.0,Male,37.964694025079204,30.893211789458064,5,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,0,11.0,Male,57.04712682333784,49.12217918854455,6,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,1,11.0,Male,59.85857377588551,52.76308783824232,6,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,0,4.0,Female,49.8764266121863,44.87700902669477,21,0,Contralateral,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,1,4.0,Female,38.839068499325016,34.6691126109836,21,1,Resected side,homologous,strength,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,0,7.0,Male,0.5644470371915714,0.44144937132938233,4,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,1,7.0,Male,0.5846965191781721,0.4539424840976931,4,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,0,15.0,Female,0.34928175675808065,0.42902695470684993,20,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,1,15.0,Female,0.3289119787338822,0.40090080746436174,20,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,0,10.0,Male,0.434148072797541,0.4620613722593755,19,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,1,10.0,Male,0.40088721305401914,0.42104414329756373,19,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,0,8.0,Male,0.6337718708358772,0.5547083707447475,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,1,8.0,Male,0.6228267858358476,0.5360069165264282,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,0,11.0,Male,0.49822208728836304,0.4511817115544041,4,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,1,11.0,Male,0.5115950369010358,0.45679829194878696,4,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,0,13.0,Female,0.3667594161929815,0.4993747205129375,11,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,1,13.0,Female,0.31440033460384426,0.45477200814209007,11,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,0,9.0,Male,0.5135343368632189,0.4450320807811214,3,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,1,9.0,Male,0.5539599550990851,0.49321406823527747,3,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,0,17.0,Male,0.4177202471401523,0.4451217310080105,4,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,1,17.0,Male,0.3820131458725804,0.41717099895872833,4,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,0,8.0,Male,0.5722143294080868,0.48472738484165084,2,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,1,8.0,Male,0.5794033431652839,0.49967276781713776,2,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,0,7.0,Male,0.44676110338500097,0.4115620317813257,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,1,7.0,Male,0.4401186865835454,0.41267598419816,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,0,8.0,Male,0.4181632755535363,0.4423911391126475,15,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,1,8.0,Male,0.3763043418723171,0.4082885746497181,15,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,0,8.0,Male,0.46385126313991926,0.438341442966472,11,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,1,8.0,Male,0.380452451167554,0.36269900021239665,11,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,0,11.0,Male,0.45949115448775074,0.4072234224261284,3,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,1,11.0,Male,0.5222464830188384,0.47773512017550585,3,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,0,10.0,Male,0.38436071950534445,0.3199576118348614,5,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,1,10.0,Male,0.36257415062117737,0.30592741216898417,5,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,0,11.0,Male,0.5643714865943016,0.5005255363996266,6,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,1,11.0,Male,0.5863773626385334,0.5302877816621482,6,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,0,4.0,Female,0.4932052320834886,0.4434401445621826,21,0,Contralateral,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,1,4.0,Female,0.4032985765546141,0.361289858251598,21,1,Resected side,homologous,clustering,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,0,7.0,Male,0.0009350163627863488,0.0034317247722695046,4,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,1,7.0,Male,0.0032725572697522207,0.006057276647799075,4,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,0,15.0,Female,0.00950210378681627,0.005596550170534837,20,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,1,15.0,Female,0.01424731182795699,0.010629769180239255,20,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,0,10.0,Male,0.006914199945867475,0.004982492796975901,19,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,1,10.0,Male,0.00889495829334908,0.007251262113021206,19,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,0,8.0,Male,0.005282842449742871,0.0033183458384831847,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,1,8.0,Male,0.003973819541841983,0.0022973338991459937,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,0,11.0,Male,0.019284712482468446,0.013473474636927597,4,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,1,11.0,Male,0.010928003740065452,0.005404776863088302,4,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,0,13.0,Female,0.011135194865910154,0.004719564450556782,11,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,1,13.0,Female,0.009073908793403885,0.0023702674094868152,11,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,0,9.0,Male,0.0013246065139473275,0.00451167718792907,3,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,1,9.0,Male,0.0020258687860370893,0.004924928491455135,3,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,0,17.0,Male,0.007363253856942497,0.006500895077928737,4,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,1,17.0,Male,0.0118630201028518,0.010712650355274342,4,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,0,8.0,Male,0.0004675081813931744,0.00368620087740621,2,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,1,8.0,Male,0.022907900888265546,0.02583858261571488,2,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,0,7.0,Male,0.0023842917251051896,0.004763981693265454,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,1,7.0,Male,0.007152875175315569,0.009244554174912135,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,0,8.0,Male,0.008586566931587969,0.006638361589316817,15,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,1,8.0,Male,0.013635655290634255,0.011399438979799403,15,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,0,8.0,Male,0.006927621233371584,0.00460324545101204,11,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,1,8.0,Male,0.0058863530111776955,0.0032739662602544535,11,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,0,11.0,Male,0.0,0.002750609086929577,3,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,1,11.0,Male,0.010674770141810815,0.013137368260176694,3,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,0,10.0,Male,0.014913510986442263,0.015427984461631166,5,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,1,10.0,Male,0.010752688172043012,0.010979150678668217,5,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,0,11.0,Male,0.0018700327255726974,0.0030806069663402193,6,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,1,11.0,Male,0.0076749259778712805,0.008597489250075103,6,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,0,4.0,Female,0.005454262116253702,0.0069494811514480125,21,0,Contralateral,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,1,4.0,Female,0.007435606313586678,0.008642814380217292,21,1,Resected side,homologous,betweenness,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,0,7.0,Male,0.5265781033828578,0.4188909460330008,4,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,1,7.0,Male,0.5527177360014766,0.4450125547185323,4,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,0,15.0,Female,0.3490225399425898,0.4153594586285966,20,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,1,15.0,Female,0.3306386083972818,0.3969575031502013,20,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,0,10.0,Male,0.4271067651937909,0.4403143727294192,19,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,1,10.0,Male,0.3920804611030045,0.4052700447055455,19,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,0,8.0,Male,0.6321010589203875,0.5630464051668762,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,1,8.0,Male,0.6160658425388144,0.5469931648522157,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,0,11.0,Male,0.48169217692174204,0.4403401212587522,4,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,1,11.0,Male,0.4977046069595641,0.456334527363487,4,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,0,13.0,Female,0.3636931966557082,0.4713557419903237,11,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,1,13.0,Female,0.3195847629945783,0.42726533226228103,11,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,0,9.0,Male,0.46892140012689437,0.4191474774941916,3,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,1,9.0,Male,0.5208304681311985,0.471074569431583,3,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,0,17.0,Male,0.43383187483463287,0.46007651452227494,4,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,1,17.0,Male,0.399315681197966,0.42557834481869533,4,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,0,8.0,Male,0.5366909417003922,0.47030051302365705,2,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,1,8.0,Male,0.567592828340703,0.5012204235970551,2,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,0,7.0,Male,0.4386180944067551,0.41573914994103384,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,1,7.0,Male,0.44124855814134617,0.4183876376087121,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,0,8.0,Male,0.3964265066485776,0.4113808068534096,15,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,1,8.0,Male,0.3672840281604989,0.38225635229841814,15,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,0,8.0,Male,0.4370939287005802,0.41421381711451066,11,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,1,8.0,Male,0.3824454198335474,0.3595833321805651,11,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,0,11.0,Male,0.41539633414971916,0.37948045714272394,3,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,1,11.0,Male,0.49925596490265817,0.4633581118287502,3,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,0,10.0,Male,0.39479044179730227,0.34677771246755246,5,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,1,10.0,Male,0.383371074918351,0.33537636952168837,5,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,0,11.0,Male,0.5269459362625404,0.4799255553597111,6,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,1,11.0,Male,0.5614905744802857,0.5144882175105436,6,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,0,4.0,Female,0.47579416847868883,0.44423120722722065,21,0,Contralateral,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,1,4.0,Female,0.39031189634337027,0.3587669590249893,21,1,Resected side,homologous,closeness,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,0,7.0,Male,0.6379209754096948,0.5023749188878508,4,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0001,1,7.0,Male,0.6621744188580723,0.5196669800301954,4,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,0,15.0,Female,0.4318581945497644,0.5038723099681761,20,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0002,1,15.0,Female,0.39895963852182614,0.46401237163420495,20,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,0,10.0,Male,0.4969590521245206,0.52008679012391,19,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0004,1,10.0,Male,0.4468846983218454,0.463051054015202,19,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,0,8.0,Male,0.6956100263742104,0.608562608652732,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0005,1,8.0,Male,0.6793640377504694,0.5853552377229582,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,0,11.0,Male,0.5509297352438266,0.50287736257012,4,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0006,1,11.0,Male,0.5635036841687743,0.5084899291890349,4,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,0,13.0,Female,0.43281323220926854,0.5624029967657725,11,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0008,1,13.0,Female,0.36899686536436693,0.5055480122269037,11,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,0,9.0,Male,0.5813669494980651,0.5055713405763247,3,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0010,1,9.0,Male,0.626393683190229,0.5575594565745213,3,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,0,17.0,Male,0.5063789650478873,0.5267317919978497,4,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0012,1,17.0,Male,0.46283364624924134,0.49014785550523654,4,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,0,8.0,Male,0.6583778608986468,0.5579673253547535,2,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0013,1,8.0,Male,0.6543427290231317,0.5608935757852711,2,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,0,7.0,Male,0.534439724352774,0.5089067549184735,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0014,1,7.0,Male,0.522264494949976,0.5036929078217083,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,0,8.0,Male,0.48725482331600356,0.5121857029048428,15,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0015,1,8.0,Male,0.44641724482097905,0.478309506715851,15,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,0,8.0,Male,0.5488793531208734,0.5265085266393242,11,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0016,1,8.0,Male,0.45046446651157024,0.43505502233605375,11,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,0,11.0,Male,0.5454572506428693,0.4836012540054851,3,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0017,1,11.0,Male,0.6084668656491168,0.5535722513177652,3,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,0,10.0,Male,0.48689735857094885,0.4139893386927068,5,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0018,1,10.0,Male,0.4466215589060374,0.380674921333828,5,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,0,11.0,Male,0.6266160912135019,0.5543793751011025,6,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0019,1,11.0,Male,0.6542429245546652,0.5889675907482984,6,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,0,4.0,Female,0.5550359511515515,0.5146167732764791,21,0,Contralateral,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet
+sub-0020,1,4.0,Female,0.45111998189397406,0.41766218632493446,21,1,Resected side,homologous,nodal_efficiency,fixed_nuisance_effects_to_common_reference,pet

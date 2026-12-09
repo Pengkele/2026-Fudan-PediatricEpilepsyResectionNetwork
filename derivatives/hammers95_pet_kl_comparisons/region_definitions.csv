@@ -1,0 +1,85 @@
+﻿roi_id,roi_label,pair_name,hemisphere,temporal,atlas,temporal_definition_source
+1,Hippocampus R,Hippocampus,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+2,Hippocampus L,Hippocampus,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+3,Amygdala R,Amygdala,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+4,Amygdala L,Amygdala,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+5,Ant_TL_med R,Ant_TL_med,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+6,Ant_TL_med L,Ant_TL_med,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+7,Ant_TL_inf Lat R,Ant_TL_inf Lat,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+8,Ant_TL_inf Lat L,Ant_TL_inf Lat,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+9,G_paraH_amb R,G_paraH_amb,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+10,G_paraH_amb L,G_paraH_amb,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+11,G_sup_temp_cent R,G_sup_temp_cent,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+12,G_sup_temp_cent L,G_sup_temp_cent,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+13,G_tem_midin R,G_tem_midin,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+14,G_tem_midin L,G_tem_midin,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+15,G_occtem La R,G_occtem La,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+16,G_occtem La L,G_occtem La,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+20,Insula L,Insula,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+21,Insula R,Insula,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+22,OL Rest Lat L,OL Rest Lat,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+23,OL Rest Lat R,OL Rest Lat,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+24,G_cing_ant_sup L,G_cing_ant_sup,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+25,G_cing_ant_sup R,G_cing_ant_sup,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+26,G_cing_post L,G_cing_post,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+27,G_cing_post R,G_cing_post,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+28,FL_mid_fr_G L,FL_mid_fr_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+29,FL_mid_fr_G R,FL_mid_fr_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+30,PosteriorTL L,PosteriorTL,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+31,PosteriorTL R,PosteriorTL,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+32,PL Rest L,PL Rest,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+33,PL Rest R,PL Rest,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+34,CaudateNucl L,CaudateNucl,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+35,CaudateNucl R,CaudateNucl,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+36,NuclAccumb L,NuclAccumb,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+37,NuclAccumb R,NuclAccumb,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+38,Putamen L,Putamen,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+39,Putamen R,Putamen,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+40,Thalamus L,Thalamus,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+41,Thalamus R,Thalamus,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+42,Pallidum L,Pallidum,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+43,Pallidum R,Pallidum,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+50,FL_precen_G L,FL_precen_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+51,FL_precen_G R,FL_precen_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+52,FL_strai_G L,FL_strai_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+53,FL_strai_G R,FL_strai_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+54,FL_OFC_AOG L,FL_OFC_AOG,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+55,FL_OFC_AOG R,FL_OFC_AOG,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+56,FL_inf_fr_G L,FL_inf_fr_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+57,FL_inf_fr_G R,FL_inf_fr_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+58,FL_sup_fr_G L,FL_sup_fr_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+59,FL_sup_fr_G R,FL_sup_fr_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+60,PL_postce_G L,PL_postce_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+61,PL_postce_G R,PL_postce_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+62,PL_sup_pa_G L,PL_sup_pa_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+63,PL_sup_pa_G R,PL_sup_pa_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+64,OL Ling_G L,OL Ling_G,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+65,OL Ling_G R,OL Ling_G,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+66,OL_cuneus L,OL_cuneus,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+67,OL_cuneus R,OL_cuneus,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+68,FL_OFC_MOG L,FL_OFC_MOG,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+69,FL_OFC_MOG R,FL_OFC_MOG,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+70,FL_OFC_LOG L,FL_OFC_LOG,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+71,FL_OFC_LOG R,FL_OFC_LOG,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+72,FL_OFC_POG L,FL_OFC_POG,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+73,FL_OFC_POG R,FL_OFC_POG,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+76,Subgen_antCing L,Subgen_antCing,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+77,Subgen_antCing R,Subgen_antCing,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+78,Subcall_area L,Subcall_area,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+79,Subcall_area R,Subcall_area,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+80,Presubgen_antCing L,Presubgen_antCing,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+81,Presubgen_antCing R,Presubgen_antCing,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+82,G_sup_temp_ant L,G_sup_temp_ant,L,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+83,G_sup_temp_ant R,G_sup_temp_ant,R,1,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+84,PL_supramarginal_gyrus L,PL_supramarginal_gyrus,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+85,PL_supramarginal_gyrus R,PL_supramarginal_gyrus,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+86,G_insula_ant L,G_insula_ant,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+87,G_insula_ant R,G_insula_ant,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+88,G_insula_mid L,G_insula_mid,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+89,G_insula_mid R,G_insula_mid,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+90,G_insula_post L,G_insula_post,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+91,G_insula_post R,G_insula_post,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+92,insula_ant_inf_c L,insula_ant_inf_c,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+93,insula_ant_inf_c R,insula_ant_inf_c,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+94,G_insula_ant Long L,G_insula_ant Long,L,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/
+95,G_insula_ant Long R,G_insula_ant Long,R,0,hammers95,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871794/

@@ -1,0 +1,245 @@
+﻿sub_id,pair_name,roi_id,roi_label,resected
+sub-0001,FL_precen_G,50,FL_precen_G L,0
+sub-0001,FL_precen_G,51,FL_precen_G R,1
+sub-0001,PL_postce_G,60,PL_postce_G L,0
+sub-0001,PL_postce_G,61,PL_postce_G R,1
+sub-0001,PL_supramarginal_gyrus,84,PL_supramarginal_gyrus L,0
+sub-0001,PL_supramarginal_gyrus,85,PL_supramarginal_gyrus R,1
+sub-0002,Hippocampus,1,Hippocampus R,1
+sub-0002,Hippocampus,2,Hippocampus L,0
+sub-0002,Amygdala,3,Amygdala R,1
+sub-0002,Amygdala,4,Amygdala L,0
+sub-0002,Ant_TL_med,5,Ant_TL_med R,1
+sub-0002,Ant_TL_med,6,Ant_TL_med L,0
+sub-0002,Ant_TL_inf Lat,7,Ant_TL_inf Lat R,1
+sub-0002,Ant_TL_inf Lat,8,Ant_TL_inf Lat L,0
+sub-0002,G_paraH_amb,9,G_paraH_amb R,1
+sub-0002,G_paraH_amb,10,G_paraH_amb L,0
+sub-0002,G_sup_temp_cent,11,G_sup_temp_cent R,1
+sub-0002,G_sup_temp_cent,12,G_sup_temp_cent L,0
+sub-0002,G_tem_midin,13,G_tem_midin R,1
+sub-0002,G_tem_midin,14,G_tem_midin L,0
+sub-0002,G_occtem La,15,G_occtem La R,1
+sub-0002,G_occtem La,16,G_occtem La L,0
+sub-0002,Insula,20,Insula L,0
+sub-0002,Insula,21,Insula R,1
+sub-0002,OL Rest Lat,22,OL Rest Lat L,0
+sub-0002,OL Rest Lat,23,OL Rest Lat R,1
+sub-0002,PosteriorTL,30,PosteriorTL L,0
+sub-0002,PosteriorTL,31,PosteriorTL R,1
+sub-0002,PL Rest,32,PL Rest L,0
+sub-0002,PL Rest,33,PL Rest R,1
+sub-0002,Putamen,38,Putamen L,0
+sub-0002,Putamen,39,Putamen R,1
+sub-0002,Thalamus,40,Thalamus L,0
+sub-0002,Thalamus,41,Thalamus R,1
+sub-0002,OL Ling_G,64,OL Ling_G L,0
+sub-0002,OL Ling_G,65,OL Ling_G R,1
+sub-0002,FL_OFC_LOG,70,FL_OFC_LOG L,0
+sub-0002,FL_OFC_LOG,71,FL_OFC_LOG R,1
+sub-0002,FL_OFC_POG,72,FL_OFC_POG L,0
+sub-0002,FL_OFC_POG,73,FL_OFC_POG R,1
+sub-0002,G_sup_temp_ant,82,G_sup_temp_ant L,0
+sub-0002,G_sup_temp_ant,83,G_sup_temp_ant R,1
+sub-0002,PL_supramarginal_gyrus,84,PL_supramarginal_gyrus L,0
+sub-0002,PL_supramarginal_gyrus,85,PL_supramarginal_gyrus R,1
+sub-0002,G_insula_ant,86,G_insula_ant L,0
+sub-0002,G_insula_ant,87,G_insula_ant R,1
+sub-0002,G_insula_mid,88,G_insula_mid L,0
+sub-0002,G_insula_mid,89,G_insula_mid R,1
+sub-0002,G_insula_post,90,G_insula_post L,0
+sub-0002,G_insula_post,91,G_insula_post R,1
+sub-0002,insula_ant_inf_c,92,insula_ant_inf_c L,0
+sub-0002,insula_ant_inf_c,93,insula_ant_inf_c R,1
+sub-0002,G_insula_ant Long,94,G_insula_ant Long L,0
+sub-0002,G_insula_ant Long,95,G_insula_ant Long R,1
+sub-0004,Hippocampus,1,Hippocampus R,1
+sub-0004,Hippocampus,2,Hippocampus L,0
+sub-0004,Amygdala,3,Amygdala R,1
+sub-0004,Amygdala,4,Amygdala L,0
+sub-0004,Ant_TL_med,5,Ant_TL_med R,1
+sub-0004,Ant_TL_med,6,Ant_TL_med L,0
+sub-0004,Ant_TL_inf Lat,7,Ant_TL_inf Lat R,1
+sub-0004,Ant_TL_inf Lat,8,Ant_TL_inf Lat L,0
+sub-0004,G_paraH_amb,9,G_paraH_amb R,1
+sub-0004,G_paraH_amb,10,G_paraH_amb L,0
+sub-0004,G_sup_temp_cent,11,G_sup_temp_cent R,1
+sub-0004,G_sup_temp_cent,12,G_sup_temp_cent L,0
+sub-0004,G_tem_midin,13,G_tem_midin R,1
+sub-0004,G_tem_midin,14,G_tem_midin L,0
+sub-0004,G_occtem La,15,G_occtem La R,1
+sub-0004,G_occtem La,16,G_occtem La L,0
+sub-0004,Insula,20,Insula L,0
+sub-0004,Insula,21,Insula R,1
+sub-0004,PosteriorTL,30,PosteriorTL L,0
+sub-0004,PosteriorTL,31,PosteriorTL R,1
+sub-0004,FL_precen_G,50,FL_precen_G L,0
+sub-0004,FL_precen_G,51,FL_precen_G R,1
+sub-0004,FL_inf_fr_G,56,FL_inf_fr_G L,0
+sub-0004,FL_inf_fr_G,57,FL_inf_fr_G R,1
+sub-0004,PL_postce_G,60,PL_postce_G L,0
+sub-0004,PL_postce_G,61,PL_postce_G R,1
+sub-0004,OL Ling_G,64,OL Ling_G L,0
+sub-0004,OL Ling_G,65,OL Ling_G R,1
+sub-0004,FL_OFC_LOG,70,FL_OFC_LOG L,0
+sub-0004,FL_OFC_LOG,71,FL_OFC_LOG R,1
+sub-0004,FL_OFC_POG,72,FL_OFC_POG L,0
+sub-0004,FL_OFC_POG,73,FL_OFC_POG R,1
+sub-0004,G_sup_temp_ant,82,G_sup_temp_ant L,0
+sub-0004,G_sup_temp_ant,83,G_sup_temp_ant R,1
+sub-0004,PL_supramarginal_gyrus,84,PL_supramarginal_gyrus L,0
+sub-0004,PL_supramarginal_gyrus,85,PL_supramarginal_gyrus R,1
+sub-0004,G_insula_ant Long,94,G_insula_ant Long L,0
+sub-0004,G_insula_ant Long,95,G_insula_ant Long R,1
+sub-0005,FL_mid_fr_G,28,FL_mid_fr_G L,0
+sub-0005,FL_mid_fr_G,29,FL_mid_fr_G R,1
+sub-0005,FL_precen_G,50,FL_precen_G L,0
+sub-0005,FL_precen_G,51,FL_precen_G R,1
+sub-0005,FL_sup_fr_G,58,FL_sup_fr_G L,0
+sub-0005,FL_sup_fr_G,59,FL_sup_fr_G R,1
+sub-0006,FL_precen_G,50,FL_precen_G L,0
+sub-0006,FL_precen_G,51,FL_precen_G R,1
+sub-0006,FL_sup_fr_G,58,FL_sup_fr_G L,0
+sub-0006,FL_sup_fr_G,59,FL_sup_fr_G R,1
+sub-0008,Hippocampus,1,Hippocampus R,0
+sub-0008,Hippocampus,2,Hippocampus L,1
+sub-0008,Amygdala,3,Amygdala R,0
+sub-0008,Amygdala,4,Amygdala L,1
+sub-0008,Ant_TL_med,5,Ant_TL_med R,0
+sub-0008,Ant_TL_med,6,Ant_TL_med L,1
+sub-0008,Ant_TL_inf Lat,7,Ant_TL_inf Lat R,0
+sub-0008,Ant_TL_inf Lat,8,Ant_TL_inf Lat L,1
+sub-0008,G_paraH_amb,9,G_paraH_amb R,0
+sub-0008,G_paraH_amb,10,G_paraH_amb L,1
+sub-0008,G_sup_temp_cent,11,G_sup_temp_cent R,0
+sub-0008,G_sup_temp_cent,12,G_sup_temp_cent L,1
+sub-0008,G_tem_midin,13,G_tem_midin R,0
+sub-0008,G_tem_midin,14,G_tem_midin L,1
+sub-0008,G_occtem La,15,G_occtem La R,0
+sub-0008,G_occtem La,16,G_occtem La L,1
+sub-0008,Insula,20,Insula L,1
+sub-0008,Insula,21,Insula R,0
+sub-0008,Putamen,38,Putamen L,1
+sub-0008,Putamen,39,Putamen R,0
+sub-0008,FL_OFC_POG,72,FL_OFC_POG L,1
+sub-0008,FL_OFC_POG,73,FL_OFC_POG R,0
+sub-0008,G_sup_temp_ant,82,G_sup_temp_ant L,1
+sub-0008,G_sup_temp_ant,83,G_sup_temp_ant R,0
+sub-0008,G_insula_ant Long,94,G_insula_ant Long L,1
+sub-0008,G_insula_ant Long,95,G_insula_ant Long R,0
+sub-0010,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0010,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0010,FL_inf_fr_G,56,FL_inf_fr_G L,1
+sub-0010,FL_inf_fr_G,57,FL_inf_fr_G R,0
+sub-0012,G_cing_ant_sup,24,G_cing_ant_sup L,1
+sub-0012,G_cing_ant_sup,25,G_cing_ant_sup R,0
+sub-0012,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0012,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0012,FL_sup_fr_G,58,FL_sup_fr_G L,1
+sub-0012,FL_sup_fr_G,59,FL_sup_fr_G R,0
+sub-0012,Presubgen_antCing,80,Presubgen_antCing L,1
+sub-0012,Presubgen_antCing,81,Presubgen_antCing R,0
+sub-0013,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0013,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0013,FL_sup_fr_G,58,FL_sup_fr_G L,1
+sub-0013,FL_sup_fr_G,59,FL_sup_fr_G R,0
+sub-0014,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0014,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0014,FL_inf_fr_G,56,FL_inf_fr_G L,1
+sub-0014,FL_inf_fr_G,57,FL_inf_fr_G R,0
+sub-0015,Hippocampus,1,Hippocampus R,0
+sub-0015,Hippocampus,2,Hippocampus L,1
+sub-0015,Amygdala,3,Amygdala R,0
+sub-0015,Amygdala,4,Amygdala L,1
+sub-0015,Ant_TL_med,5,Ant_TL_med R,0
+sub-0015,Ant_TL_med,6,Ant_TL_med L,1
+sub-0015,Ant_TL_inf Lat,7,Ant_TL_inf Lat R,0
+sub-0015,Ant_TL_inf Lat,8,Ant_TL_inf Lat L,1
+sub-0015,G_paraH_amb,9,G_paraH_amb R,0
+sub-0015,G_paraH_amb,10,G_paraH_amb L,1
+sub-0015,G_sup_temp_cent,11,G_sup_temp_cent R,0
+sub-0015,G_sup_temp_cent,12,G_sup_temp_cent L,1
+sub-0015,G_tem_midin,13,G_tem_midin R,0
+sub-0015,G_tem_midin,14,G_tem_midin L,1
+sub-0015,G_occtem La,15,G_occtem La R,0
+sub-0015,G_occtem La,16,G_occtem La L,1
+sub-0015,Insula,20,Insula L,1
+sub-0015,Insula,21,Insula R,0
+sub-0015,PosteriorTL,30,PosteriorTL L,1
+sub-0015,PosteriorTL,31,PosteriorTL R,0
+sub-0015,Thalamus,40,Thalamus L,1
+sub-0015,Thalamus,41,Thalamus R,0
+sub-0015,FL_precen_G,50,FL_precen_G L,1
+sub-0015,FL_precen_G,51,FL_precen_G R,0
+sub-0015,FL_inf_fr_G,56,FL_inf_fr_G L,1
+sub-0015,FL_inf_fr_G,57,FL_inf_fr_G R,0
+sub-0015,G_sup_temp_ant,82,G_sup_temp_ant L,1
+sub-0015,G_sup_temp_ant,83,G_sup_temp_ant R,0
+sub-0016,Ant_TL_med,5,Ant_TL_med R,0
+sub-0016,Ant_TL_med,6,Ant_TL_med L,1
+sub-0016,Ant_TL_inf Lat,7,Ant_TL_inf Lat R,0
+sub-0016,Ant_TL_inf Lat,8,Ant_TL_inf Lat L,1
+sub-0016,G_sup_temp_cent,11,G_sup_temp_cent R,0
+sub-0016,G_sup_temp_cent,12,G_sup_temp_cent L,1
+sub-0016,G_tem_midin,13,G_tem_midin R,0
+sub-0016,G_tem_midin,14,G_tem_midin L,1
+sub-0016,G_occtem La,15,G_occtem La R,0
+sub-0016,G_occtem La,16,G_occtem La L,1
+sub-0016,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0016,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0016,G_sup_temp_ant,82,G_sup_temp_ant L,1
+sub-0016,G_sup_temp_ant,83,G_sup_temp_ant R,0
+sub-0017,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0017,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0017,FL_sup_fr_G,58,FL_sup_fr_G L,1
+sub-0017,FL_sup_fr_G,59,FL_sup_fr_G R,0
+sub-0018,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0018,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0018,FL_precen_G,50,FL_precen_G L,1
+sub-0018,FL_precen_G,51,FL_precen_G R,0
+sub-0018,FL_inf_fr_G,56,FL_inf_fr_G L,1
+sub-0018,FL_inf_fr_G,57,FL_inf_fr_G R,0
+sub-0018,FL_sup_fr_G,58,FL_sup_fr_G L,1
+sub-0018,FL_sup_fr_G,59,FL_sup_fr_G R,0
+sub-0019,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0019,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0019,FL_precen_G,50,FL_precen_G L,1
+sub-0019,FL_precen_G,51,FL_precen_G R,0
+sub-0019,FL_inf_fr_G,56,FL_inf_fr_G L,1
+sub-0019,FL_inf_fr_G,57,FL_inf_fr_G R,0
+sub-0019,PL_postce_G,60,PL_postce_G L,1
+sub-0019,PL_postce_G,61,PL_postce_G R,0
+sub-0020,G_cing_ant_sup,24,G_cing_ant_sup L,1
+sub-0020,G_cing_ant_sup,25,G_cing_ant_sup R,0
+sub-0020,FL_mid_fr_G,28,FL_mid_fr_G L,1
+sub-0020,FL_mid_fr_G,29,FL_mid_fr_G R,0
+sub-0020,CaudateNucl,34,CaudateNucl L,1
+sub-0020,CaudateNucl,35,CaudateNucl R,0
+sub-0020,NuclAccumb,36,NuclAccumb L,1
+sub-0020,NuclAccumb,37,NuclAccumb R,0
+sub-0020,Putamen,38,Putamen L,1
+sub-0020,Putamen,39,Putamen R,0
+sub-0020,FL_precen_G,50,FL_precen_G L,1
+sub-0020,FL_precen_G,51,FL_precen_G R,0
+sub-0020,FL_OFC_AOG,54,FL_OFC_AOG L,1
+sub-0020,FL_OFC_AOG,55,FL_OFC_AOG R,0
+sub-0020,FL_inf_fr_G,56,FL_inf_fr_G L,1
+sub-0020,FL_inf_fr_G,57,FL_inf_fr_G R,0
+sub-0020,FL_sup_fr_G,58,FL_sup_fr_G L,1
+sub-0020,FL_sup_fr_G,59,FL_sup_fr_G R,0
+sub-0020,FL_OFC_MOG,68,FL_OFC_MOG L,1
+sub-0020,FL_OFC_MOG,69,FL_OFC_MOG R,0
+sub-0020,FL_OFC_LOG,70,FL_OFC_LOG L,1
+sub-0020,FL_OFC_LOG,71,FL_OFC_LOG R,0
+sub-0020,FL_OFC_POG,72,FL_OFC_POG L,1
+sub-0020,FL_OFC_POG,73,FL_OFC_POG R,0
+sub-0020,Subgen_antCing,76,Subgen_antCing L,1
+sub-0020,Subgen_antCing,77,Subgen_antCing R,0
+sub-0020,Subcall_area,78,Subcall_area L,1
+sub-0020,Subcall_area,79,Subcall_area R,0
+sub-0020,Presubgen_antCing,80,Presubgen_antCing L,1
+sub-0020,Presubgen_antCing,81,Presubgen_antCing R,0
+sub-0020,G_insula_ant,86,G_insula_ant L,1
+sub-0020,G_insula_ant,87,G_insula_ant R,0
+sub-0020,insula_ant_inf_c,92,insula_ant_inf_c L,1
+sub-0020,insula_ant_inf_c,93,insula_ant_inf_c R,0
